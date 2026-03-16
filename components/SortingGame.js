@@ -152,6 +152,7 @@ onClick={(e)=>!isSorted && selectItem(item,e)}
 {fallingItem && (
 
 <div style={{position:"fixed",left:0,top:0, width:itemWidth, transform:`translate(${left}px,${top}px)`,background:"#9c84ff",padding:"10px",borderRadius:"8px",pointerEvents:"none",zIndex:1000}}>
+{fallingItem.name}
 </div>
 )}
 
